@@ -1,7 +1,7 @@
 #+title:  Sidebar
 
 * [[file:index.org][Index]]
-** [[file:index.org::#file-tree][File tree]]
+** [[file:index.org::#file-structure][File tree]]
 ** [[file:auth.org::#auth][Authorization]]
 *** [[file:auth.org::#validation-middlewares][Validation middlewares]]
 ** [[file:routes/index.org][Routes]]
